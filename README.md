@@ -2,6 +2,10 @@
 
 This repository contains a comprehensive toolkit designed to help organizations implement the ISO 27001:2022 Information Security Management System (ISMS). The toolkit includes templates, policies, plans, and checklists that align with the ISO 27001:2022 standards.
 
+![20-second demo of the ISO 27001:2022 Toolkit](assets/toolkit-demo.gif)
+
+*[Download the full-quality video with sound](assets/toolkit-demo.mp4?raw=true)*
+
 ## Table of Contents
 
 1. [Gap Assessment Plan](#1-gap-assessment-plan)
